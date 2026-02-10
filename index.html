@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Boris's Farm | Viande de Lapin Fraîche &amp; Locale</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@400;600;700;800&amp;family=Material+Icons&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#194d2e",
+                "terracotta": "#d4744a",
+                "cream": "#f5f1e8",
+                "background-light": "#f6f8f7",
+                "background-dark": "#141e18",
+              },
+              fontFamily: {
+                "display": ["Inter", "sans-serif"],
+                "outfit": ["Outfit", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .glass {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .glass-dark {
+            background: rgba(25, 77, 46, 0.15);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(25, 77, 46, 0.1);
+        }
+        .gradient-overlay {
+            background: linear-gradient(to bottom, rgba(20, 30, 24, 0.4), rgba(20, 30, 24, 0.8));
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 selection:bg-primary selection:text-white">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 glass dark:bg-background-dark/80 px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+<span class="material-icons text-white">agriculture</span>
+</div>
+<span class="font-outfit text-2xl font-bold tracking-tight text-primary dark:text-white">Boris's <span class="text-terracotta">Farm</span></span>
+</div>
+<div class="hidden md:flex items-center gap-8 font-medium">
+<a class="hover:text-primary transition-colors" href="#about">Notre Histoire</a>
+<a class="hover:text-primary transition-colors" href="#produits">Produits</a>
+<a class="hover:text-primary transition-colors" href="#temoignages">Témoignages</a>
+<a class="bg-primary text-white px-6 py-2.5 rounded-lg hover:bg-opacity-90 transition-all shadow-md" href="#contact">Commander Maintenant</a>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Beninese Farm Landscape" class="w-full h-full object-cover" data-alt="Lush green Beninese landscape with natural farm scenery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWW3RtLJ_5ZkRuizTXqmSwpIehP8tfnuaZIPbzgh8GLLmr_j8Q18na5rE1cyTI6Ny-RZLyCK45ggJ9smSG-4DW7ml38MkLkH5wMyxmOWKxq5X0kCafFzBkAD_l1JRItWO9LB4YCygisQWIrUxiv5wME9bkraI_fn4cJpmidgL6EeuyjMCPpcgoCWIFKzARZMAOqMQK06yjFaulbEnIAKk5VlVV8tR9OLDHqAeKA5DxKQGDCm7GTZ-Wdrrgg0R-rwInTEHcpQMOygqa"/>
+<div class="absolute inset-0 gradient-overlay"></div>
+</div>
+<div class="relative z-10 max-w-5xl px-6 text-center text-white">
+<div class="flex justify-center gap-4 mb-8">
+<div class="glass px-4 py-2 rounded-full flex items-center gap-2 text-sm font-medium">
+<span class="material-icons text-terracotta text-base">verified</span>
+                    100% Biologique
+                </div>
+<div class="glass px-4 py-2 rounded-full flex items-center gap-2 text-sm font-medium">
+<span class="material-icons text-terracotta text-base">star</span>
+                    Qualité Premium
+                </div>
+</div>
+<h1 class="font-outfit text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                Viande de Lapin <br/>
+<span class="text-terracotta">Fraîche &amp; Locale</span>
+</h1>
+<p class="text-xl md:text-2xl text-slate-200 mb-10 max-w-2xl mx-auto font-light">
+                Directement de notre ferme biologique au Bénin à votre table. Une saveur authentique, élevée avec passion et respect.
+            </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="w-full sm:w-auto bg-primary text-white px-8 py-4 rounded-xl text-lg font-bold hover:scale-105 transition-transform shadow-xl" href="#contact">
+                    Commander Maintenant
+                </a>
+<a class="w-full sm:w-auto bg-terracotta text-white px-8 py-4 rounded-xl text-lg font-bold hover:scale-105 transition-transform shadow-xl" href="#produits">
+                    En Savoir Plus
+                </a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-icons text-white text-3xl">keyboard_arrow_down</span>
+</div>
+</header>
+<!-- Nos Produits Section -->
+<section class="py-24 bg-cream dark:bg-background-dark px-6" id="produits">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<span class="text-terracotta font-bold tracking-widest uppercase text-sm">Notre Gamme</span>
+<h2 class="font-outfit text-4xl md:text-5xl font-bold mt-2 text-primary dark:text-white">Nos Produits</h2>
+<div class="w-24 h-1 bg-terracotta mx-auto mt-4 rounded-full"></div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1: Restaurants -->
+<div class="group relative bg-white dark:bg-slate-900 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition-all duration-300">
+<div class="h-64 relative overflow-hidden">
+<img alt="Gourmet Rabbit Dish" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Exquisitely plated gourmet rabbit meat dish with greens" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjBQnVlenBzXshQaqjPyvk4iuNCbefOTMQbU1rZcBqdD8ZSOKloIQ0prYlLLFFNXZr9LDpYcRUFzD8IbhgZab1GALmDOzfr9Pa1NX-IBG7s_Uxqi5DtOVXr-9BeOpCdPtO0ljPA6qn824QAUjz2PJVX7m_9nn7prHTP0cknxWBd0CGTktQAyEf71q_g-w63OA7rEvo8f2xWT1ZKh1QqOeldSBjp1bHc9a8HcPry67a0Hdu00l6MmSwOsTdWfcMxOwPlDNi9zTHqZfg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-6">
+<h3 class="text-white font-outfit text-2xl font-bold">Pour Restaurants</h3>
+</div>
+</div>
+<div class="p-8">
+<p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                            Solutions de gros sur mesure pour les chefs et établissements gastronomiques. Approvisionnement régulier et qualité constante.
+                        </p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-sm"><span class="material-icons text-primary text-base">check_circle</span> Découpes personnalisées</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-icons text-primary text-base">check_circle</span> Livraison prioritaire</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-icons text-primary text-base">check_circle</span> Traçabilité complète</li>
+</ul>
+<button class="w-full border-2 border-primary text-primary font-bold py-3 rounded-lg group-hover:bg-primary group-hover:text-white transition-colors">Voir Tarifs Pro</button>
+</div>
+</div>
+<!-- Card 2: Families -->
+<div class="group relative bg-white dark:bg-slate-900 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition-all duration-300">
+<div class="h-64 relative overflow-hidden">
+<img alt="Healthy Family Meal" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Raw fresh rabbit meat cuts prepared for cooking" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMQ2IB_yh_1kzaWDqZ6P4a0EU4Q0-yaPoSVK7f_tYesTyR3awAURZkxbOMQHB839wjY_hFowkZx3_4o8-nbbDAvLh6yx1keiJh5h6H_8QmjQpD24A_-m46cnzIs5Lbu3ug_04HZmWAiN6cFMD8mpG-Iy4xvwVCJ2otrng8dcnKIS1YGKR0V80uDS1jtobLUhZRKyDdkwY-H6zTSYl4NkwrkMP9qVYho_Kn6RwL1CZeONUos0oG0cGPK0UkgzLj352pRrI8Yr3LBlwA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-terracotta/80 to-transparent flex items-end p-6">
+<h3 class="text-white font-outfit text-2xl font-bold">Packs Famille</h3>
+</div>
+</div>
+<div class="p-8">
+<p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                            Le meilleur pour votre foyer. Des portions adaptées pour des repas sains, riches en protéines et faibles en graisses.
+                        </p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-sm"><span class="material-icons text-terracotta text-base">check_circle</span> Fraîcheur garantie</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-icons text-terracotta text-base">check_circle</span> Prêt à cuisiner</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-icons text-terracotta text-base">check_circle</span> Recettes incluses</li>
+</ul>
+<button class="w-full border-2 border-terracotta text-terracotta font-bold py-3 rounded-lg group-hover:bg-terracotta group-hover:text-white transition-colors">Commander Pack</button>
+</div>
+</div>
+<!-- Card 3: Specials -->
+<div class="group relative bg-white dark:bg-slate-900 rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition-all duration-300">
+<div class="h-64 relative overflow-hidden">
+<img alt="Smoked Products" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Smoked and marinated artisanal rabbit meat products" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCzOQ8qnz0sclAVBiiOzUbhj0NAR5yzBcmIx5qMuM2S2cPmYzHtMSpXkQEgiJQeeufRIW5yFKr2rqEjTIoN44_mK9zK67wHyJNWnSyJNq8r0GDhwY-50M-txsffDsvjZ-xPR5tBaFKmyl0lZW2ml4Cx11RrkG9fUeoo5FHtLZqOH9Ou3ectnVN7bc9e7tLbJ8UQquy1JRft6QJPpfxGjwangw6Ik3uOdqtmA8bjUP_w_mc_C4k9g6Z1pV7aCVnCNbYelCAbif2qpSn"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-800/80 to-transparent flex items-end p-6">
+<h3 class="text-white font-outfit text-2xl font-bold">Spécialités Fumées</h3>
+</div>
+</div>
+<div class="p-8">
+<p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
+                            Découvrez nos produits transformés : lapins fumés au bois naturel et marinades artisanales aux épices locales.
+                        </p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-sm"><span class="material-icons text-slate-700 dark:text-slate-300 text-base">check_circle</span> Fumé artisanalement</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-icons text-slate-700 dark:text-slate-300 text-base">check_circle</span> Épices du terroir</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-icons text-slate-700 dark:text-slate-300 text-base">check_circle</span> Conservation naturelle</li>
+</ul>
+<button class="w-full border-2 border-slate-700 text-slate-700 dark:text-slate-300 dark:border-slate-500 font-bold py-3 rounded-lg group-hover:bg-slate-700 group-hover:text-white transition-colors">Découvrir l'Artisanal</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-24 bg-white dark:bg-background-dark overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-terracotta/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl"></div>
+<img alt="Farmer at work" class="relative z-10 rounded-2xl shadow-2xl" data-alt="Professional farmer working in a modern clean stable environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt7kptHRsKt69pDH75nYsD5VOKNHXGFb18ixXaDnMq0nOZgJiV0D6ME1Y0fZ3JEyJ4yMKvSHR3Hckm6XXs0k0RqnXYZT0H-JRvGedh9NWjrryqj72WaEkMPAR93XZQdqk1_tSy8zQ51lovkNEcuLBOs4kCRE-L9omEmWUtjOh4EloCGt2foToiM7OjtwJ13oTXUEcL7uor6rHGwrdczB4K2_qTfw560F7YtGpqRapX_-jinQRODvaQMAnRlDpqDSi7QNQoOopB_ire"/>
+<div class="absolute -bottom-6 -left-6 glass-dark p-6 rounded-xl z-20 shadow-lg border border-primary/20">
+<p class="font-outfit text-primary dark:text-white font-bold text-3xl">10+</p>
+<p class="text-xs uppercase tracking-widest font-semibold opacity-70">Années d'Expérience</p>
+</div>
+</div>
+<div>
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Engagement Qualité</span>
+<h2 class="font-outfit text-4xl md:text-5xl font-bold mt-2 text-slate-900 dark:text-white leading-tight">Pourquoi choisir la viande de Boris's Farm ?</h2>
+<p class="text-slate-600 dark:text-slate-400 mt-6 mb-10 text-lg leading-relaxed">
+                    Nous ne nous contentons pas d'élever des lapins, nous cultivons une excellence nutritionnelle tout en respectant l'environnement béninois. Notre approche holistique garantit une viande tendre, saine et savoureuse.
+                </p>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-12 h-12 shrink-0 bg-primary/10 rounded-lg flex items-center justify-center">
+<span class="material-icons text-primary">eco</span>
+</div>
+<div>
+<h4 class="font-bold text-xl mb-1">Élevage Éthique</h4>
+<p class="text-slate-500">Nos lapins sont élevés en plein air avec un accès constant à une alimentation végétale naturelle.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-12 h-12 shrink-0 bg-terracotta/10 rounded-lg flex items-center justify-center">
+<span class="material-icons text-terracotta">shutter_speed</span>
+</div>
+<div>
+<h4 class="font-bold text-xl mb-1">Ultra Fraîcheur</h4>
+<p class="text-slate-500">Un circuit court garantissant que le produit arrive à votre porte moins de 24h après la préparation.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-12 h-12 shrink-0 bg-primary/10 rounded-lg flex items-center justify-center">
+<span class="material-icons text-primary">local_shipping</span>
+</div>
+<div>
+<h4 class="font-bold text-xl mb-1">Livraison Locale</h4>
+<p class="text-slate-500">Service de livraison optimisé pour Cotonou et Porto-Novo, garantissant la chaîne du froid.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact / Devis Section -->
+<section class="py-24 bg-cream dark:bg-background-dark/50" id="contact">
+<div class="max-w-7xl mx-auto px-6">
+<div class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden shadow-2xl flex flex-col lg:flex-row">
+<!-- Left: Form -->
+<div class="lg:w-3/5 p-8 md:p-16">
+<h2 class="font-outfit text-4xl font-bold text-primary dark:text-white mb-4">Demandez Votre Devis</h2>
+<p class="text-slate-500 mb-10">Remplissez le formulaire ci-dessous et notre équipe vous contactera dans les 2 heures.</p>
+<form class="space-y-6">
+<div class="grid md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-semibold uppercase tracking-wider text-slate-600">Nom Complet</label>
+<input class="w-full bg-cream border-none rounded-lg focus:ring-2 focus:ring-primary p-4 dark:bg-slate-800" placeholder="Jean Dupont" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold uppercase tracking-wider text-slate-600">Téléphone</label>
+<input class="w-full bg-cream border-none rounded-lg focus:ring-2 focus:ring-primary p-4 dark:bg-slate-800" placeholder="+229 XX XX XX XX" type="tel"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold uppercase tracking-wider text-slate-600">Type de Client</label>
+<select class="w-full bg-cream border-none rounded-lg focus:ring-2 focus:ring-primary p-4 dark:bg-slate-800">
+<option>Particulier / Famille</option>
+<option>Restaurant / Chef</option>
+<option>Hôtel / Buffet</option>
+<option>Revendeur</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold uppercase tracking-wider text-slate-600">Votre Message</label>
+<textarea class="w-full bg-cream border-none rounded-lg focus:ring-2 focus:ring-primary p-4 dark:bg-slate-800" placeholder="Dites-nous vos besoins spécifiques..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg hover:shadow-primary/30 transition-all flex items-center justify-center gap-3">
+                            Envoyer la Demande
+                            <span class="material-icons">send</span>
+</button>
+</form>
+</div>
+<!-- Right: Benefits/Info -->
+<div class="lg:w-2/5 bg-primary p-12 text-white relative overflow-hidden">
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-white/5 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<h3 class="font-outfit text-3xl font-bold mb-8">Pourquoi nous ?</h3>
+<ul class="space-y-8">
+<li class="flex gap-4">
+<span class="material-icons text-terracotta">check_circle</span>
+<div>
+<p class="font-bold">Production 100% Locale</p>
+<p class="text-sm opacity-80">Soutenez l'économie béninoise avec des produits de notre terroir.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="material-icons text-terracotta">check_circle</span>
+<div>
+<p class="font-bold">Zéro Antibiotiques</p>
+<p class="text-sm opacity-80">Une croissance naturelle sans additifs chimiques ni hormones.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="material-icons text-terracotta">check_circle</span>
+<div>
+<p class="font-bold">Conseils Culinaire</p>
+<p class="text-sm opacity-80">Accompagnement gratuit sur les meilleures façons de préparer nos produits.</p>
+</div>
+</li>
+</ul>
+<div class="mt-16 pt-16 border-t border-white/10">
+<p class="text-xs uppercase tracking-widest opacity-60 mb-4">Notre Emplacement</p>
+<div class="flex items-center gap-3">
+<span class="material-icons">location_on</span>
+<span>Ferme Expérimentale, Abomey-Calavi, Bénin</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-background-dark text-white py-12 px-6 border-t border-white/5">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary rounded flex items-center justify-center">
+<span class="material-icons text-white text-sm">agriculture</span>
+</div>
+<span class="font-outfit text-xl font-bold tracking-tight">Boris's <span class="text-terracotta">Farm</span></span>
+</div>
+<div class="flex gap-8 text-sm opacity-70">
+<a class="hover:text-terracotta transition-colors" href="#">Confidentialité</a>
+<a class="hover:text-terracotta transition-colors" href="#">Conditions</a>
+<a class="hover:text-terracotta transition-colors" href="#">FAQ</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-terracotta transition-colors" href="#">
+<img alt="Facebook" class="w-5 h-5 invert" data-alt="Facebook social media icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATCG62BwIkJwywpdQpcQTe-AYYP_MhDe0UQ8cY1Y925ugIVBkOVad3ZUbtwWHQOhZJoQn-N6aoL4ovpB0YTXsNWEuR7iSCsUk-b6W9axBCYXYX5ruqSlAEPiv-6ZIdTiu8ZnHYihWExo87AncizQ8CCPUT7hegaYXAYa9jieby6uY8OI9uwVPDfjgP16jMVO1l3ue9vNIu8nBdiYlzqAC5CeYV8PpxYdCCWqg6HbURtm3uuGTGPSDyJrs-ec5NwIT33hDJwKdB_dzQ"/>
+</a>
+<a class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-terracotta transition-colors" href="#">
+<img alt="Instagram" class="w-5 h-5 invert" data-alt="Instagram social media icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_g2hhu0RgET6JNoZM6WWVmewW-GLThxgsQxhus9ebcv231C1t2Hb5H1vqScH8eFMzUT0NndqkXk2QYHvVYWQe6E7RsfNO0vuzpiNtgEtiDfz1lWFVYFQUjvtsr2zCPMON8ZlPxHo41Th2h8oNSTA1ku6ldskWNqYNDVATDBGqIJcBVayOlCh_e8s1-lUw5ewcxEajRSbwoOEQQikCi8Fs6w_XFB7_-sDtMOKH-UKuTWRF7msxOdQ3LYIT3jY5_Yq5TYao56memLwz"/>
+</a>
+<a class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-terracotta transition-colors" href="#">
+<img alt="WhatsApp" class="w-5 h-5 invert" data-alt="WhatsApp social media icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKkPiXvEitrTMw7mJXbDlgHgB0gYuCfTTBhmwS2SY31qIwtx81BSpipaNdJ-6irKJk5KA6f4lOPEqDop5DtIjjC-NHyGFZw77SBmmv02l4ucbc42pT9f7X74HgrCYtrGQoS0T_ukMC57UUD5IohLm902zGDANc6ZLkEjHWDyuFnNDVM4En70WbqoevIqbwgSuRI0kcPwiYCd9oJeEI28dE8lXE1g_IrwiLZ_HvM7ZaNX3MFqmTiNQ-CftU9gEcl39aujD2AeIN3X1R"/>
+</a>
+</div>
+</div>
+<div class="text-center mt-12 opacity-40 text-xs">
+            © 2024 Boris's Farm Benin. Tous droits réservés. Élevage avec excellence.
+        </div>
+</footer>
+</body></html>
